@@ -4,7 +4,7 @@ Machine Learning Engineer II at Shopify working on Campaign Autopilot: cross-cha
 
 - **Website & Writing:** [saipaladugu.com](https://saipaladugu.com) · [Pre-Registered Quantitative Evaluation](https://saipaladugu.com/writing/model-garden)
 - **LinkedIn:** [linkedin.com/in/saipaladugu](https://linkedin.com/in/saipaladugu)
-- **Focus:** Ads ML & Auctions, LLM Inference & Quantization, Online Learning, Statistical Evaluation
+- **Focus:** Ads ML & Auctions, LLM Evaluation, Virtual Cell & Domain Adaptation, Online Learning, Statistical Evaluation
 
 #### Selected Work
 - **[Model Garden Writeup](https://saipaladugu.com/writing/model-garden):** Pre-registered quantitative evaluation harness (660+ logged experiments), six-way failure taxonomy, MCPT, and exchange-tape replay audits.
